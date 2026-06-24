@@ -92,10 +92,10 @@ class Program
         Console.WriteLine($"Recall:    {metrics.PositiveRecall:F2}");
 
         // 7) Zapisujemy model do pliku
-        mlContext.Model.Save(model, trainData.Schema, "ModelFilmy.zip");
+        // mlContext.Model.Save(model, trainData.Schema, "ModelFilmy.zip");
 
-        Console.WriteLine();
-        Console.WriteLine("Model zapisany do pliku ModelFilmy.zip");
+        // Console.WriteLine();
+        // Console.WriteLine("Model zapisany do pliku ModelFilmy.zip");
 
         // 8) Tworzymy silnik predykcji
         var predEngine = mlContext.Model.CreatePredictionEngine<MovieData, MoviePrediction>(model);
